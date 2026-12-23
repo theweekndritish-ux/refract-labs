@@ -3,6 +3,7 @@ export interface WorkItem {
   title: string;
   type: string;
   image: string;
+  images?: string[];
   description?: string;
   link?: string;
   featuredOnHome?: boolean;
@@ -48,7 +49,36 @@ export interface LeadItem {
   createdAt: string;
 }
 
-const API_BASE = import.meta.env.VITE_API_URL || 'http://localhost:5001/api';
+export interface SkillGroup {
+  title: string;
+  items: string[];
+}
+
+export interface ResumeExperience {
+  role: string;
+  company: string;
+  location: string;
+  period: string;
+  points: string[];
+}
+
+export interface ResumeEducation {
+  school: string;
+  location: string;
+  period: string;
+  degree: string;
+  detail: string;
+}
+
+export interface ResumeContent {
+  skillGroups: SkillGroup[];
+  experience: ResumeExperience[];
+  education: ResumeEducation;
+  certifications: string[];
+  languages: string[];
+}
+
+const API_BASE = import.meta.env.VITE_API_URL || (import.meta.env.DEV ? 'http://localhost:5001/api' : '/api');
 const CONTENT_UPDATED_EVENT = 'refract-content-updated';
 
 // ── Auth helpers ──────────────────────────────────────────
@@ -120,6 +150,11 @@ export const updateTeamMember = (id: string, data: Partial<TeamMember>) =>
   apiFetch<TeamMember>(`/team/${id}`, { method: 'PUT', headers: authHeaders(), body: JSON.stringify(data) });
 export const deleteTeamMember = (id: string) =>
   apiFetch<{ message: string }>(`/team/${id}`, { method: 'DELETE', headers: authHeaders() });
+
+// ── Resume / Skills ──────────────────────────────────────
+export const fetchResume = () => apiFetch<ResumeContent>('/resume');
+export const updateResume = (data: ResumeContent) =>
+  apiFetch<ResumeContent>('/resume', { method: 'PUT', headers: authHeaders(), body: JSON.stringify(data) });
 
 // ── Leads ─────────────────────────────────────────────────
 export const submitLead = (data: { name: string; email: string; mobile: string; message: string }) =>

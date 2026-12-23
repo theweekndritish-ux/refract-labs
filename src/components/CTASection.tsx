@@ -140,8 +140,8 @@ const CTASection = () => {
               margin: 0,
             }}
           >
-            Ready to define<br />
-            <span style={{ color: '#e07030' }}>your identity?</span>
+            Ready to build<br />
+            <span style={{ color: '#e07030' }}>something great?</span>
           </h2>
 
           <p
@@ -154,8 +154,8 @@ const CTASection = () => {
               maxWidth: '420px',
             }}
           >
-            Let's build something that commands attention and converts. 
-            Start a conversation with our team today.
+            Whether it's a product, a website or a fresh brand —
+            I'd love to hear about it. Let's start the conversation.
           </p>
 
           <Link to="/contact" onClick={() => window.scrollTo(0, 0)}>
@@ -164,7 +164,7 @@ const CTASection = () => {
               className="hero-cta-btn"
               style={{ marginTop: '28px' }}
             >
-              Start a Project
+              Contact
             </button>
           </Link>
         </div>

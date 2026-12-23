@@ -29,7 +29,7 @@ const AdminLogin = () => {
   return (
     <div className="admin-shell-bg min-h-screen px-4 py-6 sm:px-6 lg:px-8">
       <Helmet>
-        <title>Admin Login — RefractLabs</title>
+        <title>Admin Login — Refract Labs</title>
         <meta name="robots" content="noindex, nofollow, noarchive, nosnippet" />
         <meta name="googlebot" content="noindex, nofollow" />
       </Helmet>
@@ -40,19 +40,19 @@ const AdminLogin = () => {
 
           <div className="relative z-10 max-w-2xl">
             <span className="admin-chip">Admin access</span>
-            <p className="mt-6 text-sm font-medium uppercase tracking-[0.26em] text-slate-400">RefractLabs control panel</p>
+            <p className="mt-6 text-sm font-medium uppercase tracking-[0.26em] text-slate-400">Refract Labs portfolio panel</p>
             <h1 className="mt-4 text-4xl font-bold leading-tight text-white font-['Space_Grotesk'] xl:text-5xl">
               Clean admin UI for faster edits and less visual noise.
             </h1>
             <p className="mt-5 max-w-xl text-base leading-8 text-slate-300">
-              Sign in to manage team, works, and testimonials from one consistent workspace. Simpler layout, cleaner spacing, easier scanning.
+              Sign in to manage projects, testimonials and leads from one consistent workspace. Simpler layout, cleaner spacing, easier scanning.
             </p>
           </div>
 
           <div className="relative z-10 grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
             {[
               { title: 'Protected access', copy: 'Only admin credentials can open the workspace.', icon: FiShield },
-              { title: 'Single system', copy: 'Team, works, and testimonials stay in one place.', icon: FiLock },
+              { title: 'Single system', copy: 'Projects, testimonials and leads stay in one place.', icon: FiLock },
               { title: 'Quick workflow', copy: 'Log in and jump straight to the section you need.', icon: FiArrowRight },
             ].map((item) => {
               const Icon = item.icon;
@@ -77,7 +77,7 @@ const AdminLogin = () => {
                 <span className="admin-chip">Secure sign in</span>
                 <h2 className="mt-4 text-3xl font-semibold text-white font-['Space_Grotesk'] sm:text-[34px]">Welcome back</h2>
                 <p className="mt-3 text-sm leading-7 text-slate-400">
-                  Use your admin credentials to access the redesigned RefractLabs dashboard.
+                  Use your admin credentials to access the Refract Labs dashboard.
                 </p>
               </div>
               <div className="hidden h-14 w-14 shrink-0 items-center justify-center rounded-2xl border border-white/10 bg-white/[0.04] text-white sm:flex">

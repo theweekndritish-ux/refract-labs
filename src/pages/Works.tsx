@@ -13,6 +13,56 @@ import { fetchWorkItems, subscribeToContentUpdates, type WorkItem } from '../lib
 
 gsap.registerPlugin(ScrollTrigger);
 
+const WorkCardGallery = ({ images, title }: { images: string[]; title: string }) => {
+  const [active, setActive] = useState(0);
+
+  useEffect(() => {
+    setActive(0);
+    if (images.length <= 1) return;
+    const timer = window.setInterval(() => setActive((index) => (index + 1) % images.length), 3500);
+    return () => window.clearInterval(timer);
+  }, [images.length]);
+
+  return (
+    <div style={{ position: 'absolute', inset: 0, overflow: 'hidden', background: '#0b0d12' }}>
+      {images.map((src, index) => (
+        <img
+          key={`${src}-${index}`}
+          src={src}
+          alt={`${title} preview ${index + 1}`}
+          style={{
+            position: 'absolute',
+            inset: 0,
+            width: '100%',
+            height: '100%',
+            objectFit: 'cover',
+            objectPosition: 'top center',
+            opacity: index === active ? 1 : 0,
+            transition: 'opacity 0.7s ease',
+          }}
+        />
+      ))}
+      {images.length > 1 && (
+        <div style={{
+          position: 'absolute',
+          right: '14px',
+          bottom: '12px',
+          display: 'flex',
+          gap: '6px',
+          padding: '6px 8px',
+          borderRadius: '999px',
+          background: 'rgba(0,0,0,0.45)',
+          backdropFilter: 'blur(6px)',
+        }}>
+          {images.map((_, index) => (
+            <span key={index} style={{ width: '6px', height: '6px', borderRadius: '50%', background: index === active ? '#fff' : 'rgba(255,255,255,0.45)' }} />
+          ))}
+        </div>
+      )}
+    </div>
+  );
+};
+
 const Works = () => {
   useSmoothScroll();
   const heroRef = useRef<HTMLDivElement>(null);
@@ -105,46 +155,52 @@ const Works = () => {
       <div style={{
         width: '100%',
         height: '70%',
-        background: `url(${item.image}) center/cover no-repeat`,
         position: 'relative',
+        overflow: 'hidden',
+        background: '#0b0d12',
       }}>
-        {/* Fallback gradient */}
-        <div style={{
-          position: 'absolute',
-          inset: 0,
-          background: `linear-gradient(135deg, hsl(${(Number(item.id) * 60) % 360}, 70%, 20%) 0%, hsl(${(Number(item.id) * 60 + 30) % 360}, 60%, 15%) 100%)`,
-        }}>
-          {/* Mock UI elements */}
+        {(item.images?.length || item.image) ? (
+          <WorkCardGallery
+            key={`${item.id}-gallery`}
+            images={item.images?.length ? item.images : [item.image]}
+            title={item.title}
+          />
+        ) : (
           <div style={{
             position: 'absolute',
-            top: '20px',
-            left: '20px',
-            right: '20px',
-            display: 'flex',
-            gap: '8px',
-          }}>
-            <div style={{ width: '8px', height: '8px', borderRadius: '50%', background: '#ff5f57' }} />
-            <div style={{ width: '8px', height: '8px', borderRadius: '50%', background: '#febc2e' }} />
-            <div style={{ width: '8px', height: '8px', borderRadius: '50%', background: '#28c840' }} />
-          </div>
-          {/* Content placeholder */}
-          <div style={{
-            position: 'absolute',
-            top: '50%',
-            left: '50%',
-            transform: 'translate(-50%, -50%)',
-            textAlign: 'center',
+            inset: 0,
+            background: `linear-gradient(135deg, hsl(${(Number(item.id) * 60) % 360}, 70%, 20%) 0%, hsl(${(Number(item.id) * 60 + 30) % 360}, 60%, 15%) 100%)`,
           }}>
             <div style={{
-              fontFamily: 'Space Grotesk, sans-serif',
-              fontSize: isMobile ? '18px' : '24px',
-              fontWeight: 700,
-              color: 'white',
+              position: 'absolute',
+              top: '20px',
+              left: '20px',
+              right: '20px',
+              display: 'flex',
+              gap: '8px',
             }}>
-              {item.title}
+              <div style={{ width: '8px', height: '8px', borderRadius: '50%', background: '#ff5f57' }} />
+              <div style={{ width: '8px', height: '8px', borderRadius: '50%', background: '#febc2e' }} />
+              <div style={{ width: '8px', height: '8px', borderRadius: '50%', background: '#28c840' }} />
+            </div>
+            <div style={{
+              position: 'absolute',
+              top: '50%',
+              left: '50%',
+              transform: 'translate(-50%, -50%)',
+              textAlign: 'center',
+            }}>
+              <div style={{
+                fontFamily: 'Space Grotesk, sans-serif',
+                fontSize: isMobile ? '18px' : '24px',
+                fontWeight: 700,
+                color: 'white',
+              }}>
+                {item.title}
+              </div>
             </div>
           </div>
-        </div>
+        )}
       </div>
       {/* Info */}
       <div style={{
@@ -228,20 +284,20 @@ const Works = () => {
   return (
     <div style={{ width: '100%', minHeight: '100vh', background: '#080808' }}>
       <SEO
-        title="Our Works — Portfolio & Case Studies"
-        description="Explore RefractLabs' portfolio of web applications, UI/UX designs and social media campaigns built for ambitious brands across industries worldwide."
-        keywords="web development portfolio, UI UX design projects, React case studies, social media campaigns, digital agency portfolio, RefractLabs works"
+        title="Projects & Case Studies"
+        description="Explore the projects built by Ritish Sharma — AI-powered SaaS platforms and responsive multi-clinic websites."
+        keywords="Ritish Sharma projects, AI SaaS platform, Adgentic, KYNA Physiotherapy, React projects, Vue 3 projects, full stack portfolio"
         url="/works"
         breadcrumbs={[
           { name: 'Home', url: '/' },
-          { name: 'Works', url: '/works' },
+          { name: 'Projects', url: '/works' },
         ]}
         schema={{
           '@context': 'https://schema.org',
           '@type': 'CollectionPage',
           '@id': 'https://refractlabs.com/works#webpage',
           url: 'https://refractlabs.com/works',
-          name: 'RefractLabs Works & Portfolio',
+          name: 'Ritish Sharma — Projects & Portfolio',
           isPartOf: { '@id': 'https://refractlabs.com/#website' },
           about: { '@id': 'https://refractlabs.com/#organization' },
           inLanguage: 'en-US',
@@ -293,7 +349,7 @@ const Works = () => {
           position: 'relative',
           zIndex: 1,
         }}>
-          Recent Works
+          Selected Projects
         </h1>
         <p style={{
           fontSize: isMobile ? '14px' : '16px',
@@ -304,10 +360,10 @@ const Works = () => {
           position: 'relative',
           zIndex: 1,
         }}>
-          Let's discuss scope, timing, and fit.
+          A selection of production projects I've built — from AI SaaS platforms to multi-clinic websites.
         </p>
         <div style={{ display: 'flex', gap: '20px', marginTop: '32px', flexWrap: 'wrap', justifyContent: 'center', position: 'relative', zIndex: 1 }}>
-          <Link to="/contact" onClick={() => window.scrollTo(0, 0)}><button className="hero-cta-btn">Work With Us</button></Link>
+          <Link to="/contact" onClick={() => window.scrollTo(0, 0)}><button className="hero-cta-btn">Contact</button></Link>
           <ExploreServicesButton />
         </div>
       </div>

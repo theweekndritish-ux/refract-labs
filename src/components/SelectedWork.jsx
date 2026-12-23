@@ -59,7 +59,7 @@ const SelectedWork = () => {
         <div style={{ textAlign: 'center', maxWidth: '700px', margin: '0 auto', padding: isMobile ? '0 24px' : '0 80px', marginBottom: isMobile ? '24px' : '36px' }}>
           <h2 style={{ fontSize: isMobile ? '32px' : '52px', fontWeight: 700, color: 'white', letterSpacing: '-1.5px' }}>Selected work</h2>
           <p style={{ color: '#888', fontSize: isMobile ? '14px' : '16px', lineHeight: 1.75, marginTop: '16px' }}>
-            Redefining the standard. We sharpen clarity, elevate design, and build digital identities that perform at the highest level.
+            A selection of projects I've designed and built — sharp, fast and focused on real outcomes.
           </p>
         </div>
 
@@ -94,10 +94,10 @@ const SelectedWork = () => {
       <div style={{ textAlign: 'center', maxWidth: '700px', margin: '0 auto', padding: isMobile ? '0 24px' : '0 80px', marginBottom: isMobile ? '24px' : '36px' }}>
         <h2 style={{ fontSize: isMobile ? '32px' : '52px', fontWeight: 700, color: 'white', letterSpacing: '-1.5px' }}>Selected work</h2>
         <p style={{ color: '#888', fontSize: isMobile ? '14px' : '16px', lineHeight: 1.75, marginTop: '16px' }}>
-          Redefining the standard. We sharpen clarity, elevate design, and build digital identities that perform at the highest level.
+          A selection of projects I've designed and built — sharp, fast and focused on real outcomes.
         </p>
         <div style={{ marginTop: isMobile ? '18px' : '24px', display: 'flex', flexDirection: isMobile ? 'column' : 'row', justifyContent: 'center', alignItems: 'center', gap: isMobile ? '12px' : '16px' }}>
-          <Link to="/contact" onClick={() => window.scrollTo(0, 0)}><button style={{ background: '#c2622a', borderRadius: '50px', padding: isMobile ? '12px 24px' : '13px 26px', color: 'white', fontWeight: 600, border: 'none', cursor: 'pointer', fontSize: isMobile ? '14px' : '16px' }}>Work With Us</button></Link>
+          <Link to="/contact" onClick={() => window.scrollTo(0, 0)}><button style={{ background: '#c2622a', borderRadius: '50px', padding: isMobile ? '12px 24px' : '13px 26px', color: 'white', fontWeight: 600, border: 'none', cursor: 'pointer', fontSize: isMobile ? '14px' : '16px' }}>Contact</button></Link>
           <ExploreServicesButton style={{ fontSize: isMobile ? '14px' : '16px' }} />
         </div>
       </div>

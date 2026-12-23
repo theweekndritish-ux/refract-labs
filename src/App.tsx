@@ -1,4 +1,4 @@
-import { BrowserRouter as Router, Routes, Route, useLocation } from 'react-router-dom';
+import { BrowserRouter as Router, Routes, Route, Navigate, useLocation } from 'react-router-dom';
 import { lazy, Suspense, useLayoutEffect } from 'react';
 import { getLenisInstance } from './hooks/useSmoothScroll';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
@@ -41,10 +41,7 @@ import Home from './pages/Home';
 import About from './pages/About';
 import Works from './pages/Works';
 import Contact from './pages/Contact';
-import PrivacyPolicy from './pages/PrivacyPolicy';
-import TermsOfService from './pages/TermsOfService';
-import CookiePolicy from './pages/CookiePolicy';
-import TestimonialsPage from './pages/TestimonialsPage';
+import Skills from './pages/Skills';
 
 // Admin routes are lazy-loaded so they're only compiled/downloaded when accessed
 const AdminLogin = lazy(() => import('./pages/admin/AdminLogin'));
@@ -54,6 +51,7 @@ const TeamManagement = lazy(() => import('./pages/admin/TeamManagement'));
 const WorksManagement = lazy(() => import('./pages/admin/WorksManagement'));
 const TestimonialsManagement = lazy(() => import('./pages/admin/TestimonialsManagement'));
 const LeadsManagement = lazy(() => import('./pages/admin/LeadsManagement'));
+const SkillsManagement = lazy(() => import('./pages/admin/SkillsManagement'));
 
 const AdminFallback = () => (
   <div className="flex min-h-screen items-center justify-center bg-[#0a0a0a]">
@@ -70,11 +68,9 @@ function App() {
         <Route path="/" element={<Home />} />
         <Route path="/about" element={<About />} />
         <Route path="/works" element={<Works />} />
-        <Route path="/testimonials" element={<TestimonialsPage />} />
+        <Route path="/skills" element={<Skills />} />
+        <Route path="/testimonials" element={<Navigate to="/skills" replace />} />
         <Route path="/contact" element={<Contact />} />
-        <Route path="/privacy-policy" element={<PrivacyPolicy />} />
-        <Route path="/terms-of-service" element={<TermsOfService />} />
-        <Route path="/cookie-policy" element={<CookiePolicy />} />
 
         {/* Admin Routes (lazy-loaded) */}
         <Route
@@ -89,6 +85,7 @@ function App() {
           <Route path="team" element={<Suspense fallback={<AdminFallback />}><TeamManagement /></Suspense>} />
           <Route path="works" element={<Suspense fallback={<AdminFallback />}><WorksManagement /></Suspense>} />
           <Route path="testimonials" element={<Suspense fallback={<AdminFallback />}><TestimonialsManagement /></Suspense>} />
+          <Route path="skills" element={<Suspense fallback={<AdminFallback />}><SkillsManagement /></Suspense>} />
           <Route path="leads" element={<Suspense fallback={<AdminFallback />}><LeadsManagement /></Suspense>} />
         </Route>
       </Routes>

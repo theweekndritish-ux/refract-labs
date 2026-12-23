@@ -5,6 +5,9 @@ import auth from '../middleware/auth.js';
 
 const router = Router();
 
+const escapeHtml = (value = '') =>
+  String(value).replace(/[&<>"']/g, (ch) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]));
+
 const toDTO = (l) => ({
   id: l._id,
   name: l.name,
@@ -18,32 +21,41 @@ const toDTO = (l) => ({
 // Send email notification
 const sendEmailNotification = async (lead) => {
   try {
+    const smtpEmail = process.env.SMTP_EMAIL || 'hello.refractlabs@gmail.com';
+    const smtpPassword = (process.env.SMTP_PASSWORD || '').replace(/\s+/g, '');
+    const notificationEmail = process.env.LEAD_NOTIFICATION_EMAIL || 'ritishfj@gmail.com';
     const transporter = nodemailer.createTransport({
       service: 'gmail',
       auth: {
-        user: process.env.SMTP_EMAIL || 'hello.refractlabs@gmail.com',
-        pass: process.env.SMTP_PASSWORD,
+        user: smtpEmail,
+        pass: smtpPassword,
       },
     });
 
+    const name = escapeHtml(lead.name);
+    const email = escapeHtml(lead.email);
+    const mobile = escapeHtml(lead.mobile);
+    const message = escapeHtml(lead.message || 'No message');
+
     await transporter.sendMail({
-      from: `"RefractLabs Website" <${process.env.SMTP_EMAIL || 'hello.refractlabs@gmail.com'}>`,
-      to: 'hello.refractlabs@gmail.com',
+      from: `"Refract Labs Portfolio" <${smtpEmail}>`,
+      to: notificationEmail,
+      replyTo: lead.email,
       subject: `New Lead: ${lead.name}`,
       html: `
         <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto;">
           <h2 style="color: #333; border-bottom: 2px solid #c75b2a; padding-bottom: 10px;">🔔 New Lead from Website</h2>
           <table style="width: 100%; border-collapse: collapse; margin-top: 20px;">
-            <tr><td style="padding: 10px; font-weight: bold; color: #555;">Name:</td><td style="padding: 10px;">${lead.name}</td></tr>
-            <tr style="background: #f9f9f9;"><td style="padding: 10px; font-weight: bold; color: #555;">Email:</td><td style="padding: 10px;"><a href="mailto:${lead.email}">${lead.email}</a></td></tr>
-            <tr><td style="padding: 10px; font-weight: bold; color: #555;">Mobile:</td><td style="padding: 10px;"><a href="tel:${lead.mobile}">${lead.mobile}</a></td></tr>
-            <tr style="background: #f9f9f9;"><td style="padding: 10px; font-weight: bold; color: #555;">Message:</td><td style="padding: 10px;">${lead.message || 'No message'}</td></tr>
+            <tr><td style="padding: 10px; font-weight: bold; color: #555;">Name:</td><td style="padding: 10px;">${name}</td></tr>
+            <tr style="background: #f9f9f9;"><td style="padding: 10px; font-weight: bold; color: #555;">Email:</td><td style="padding: 10px;"><a href="mailto:${email}">${email}</a></td></tr>
+            <tr><td style="padding: 10px; font-weight: bold; color: #555;">Mobile:</td><td style="padding: 10px;"><a href="tel:${mobile}">${mobile}</a></td></tr>
+            <tr style="background: #f9f9f9;"><td style="padding: 10px; font-weight: bold; color: #555;">Message:</td><td style="padding: 10px;">${message}</td></tr>
           </table>
-          <p style="color: #999; font-size: 12px; margin-top: 30px;">This email was sent from the RefractLabs website contact form.</p>
+          <p style="color: #999; font-size: 12px; margin-top: 30px;">This email was sent from the Refract Labs portfolio contact form.</p>
         </div>
       `,
     });
-    console.log('📧 Lead notification email sent');
+    console.log(`📧 Lead notification email sent to ${notificationEmail}`);
   } catch (err) {
     console.error('❌ Email send failed:', err.message);
   }
@@ -61,7 +73,7 @@ router.post('/', async (req, res) => {
     // Send email in background (don't block response)
     sendEmailNotification(lead);
 
-    res.status(201).json({ message: 'Thank you! We will get back to you soon.' });
+    res.status(201).json({ message: 'Thank you! I will get back to you soon.' });
   } catch (err) {
     res.status(500).json({ message: 'Server error' });
   }

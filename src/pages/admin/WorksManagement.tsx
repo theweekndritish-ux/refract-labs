@@ -11,7 +11,7 @@ import Modal from '../../components/admin/Modal';
 const WORK_TYPES = ['Social Media Management', 'Web Design', 'Web Development', 'Identity', 'Software', '3D Animation', 'UI/UX'];
 
 const defaultFormData = (): Partial<WorkItem> => ({
-  title: '', type: '', image: '', description: '', link: '', featuredOnHome: false,
+  title: '', type: '', image: '', images: [], description: '', link: '', featuredOnHome: false,
 });
 
 const WorksManagement = () => {
@@ -20,6 +20,7 @@ const WorksManagement = () => {
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [editingWork, setEditingWork] = useState<WorkItem | null>(null);
   const [formData, setFormData] = useState<Partial<WorkItem>>(defaultFormData);
+  const [newGalleryImage, setNewGalleryImage] = useState('');
 
   const loadWorks = async () => {
     try { setWorks(await fetchWorkItems()); } finally { setIsLoading(false); }
@@ -30,12 +31,14 @@ const WorksManagement = () => {
   const openAddModal = () => {
     setEditingWork(null);
     setFormData(defaultFormData());
+    setNewGalleryImage('');
     setIsModalOpen(true);
   };
 
   const openEditModal = (work: WorkItem) => {
     setEditingWork(work);
-    setFormData(work);
+    setFormData({ ...work, images: work.images || [] });
+    setNewGalleryImage('');
     setIsModalOpen(true);
   };
 
@@ -45,6 +48,7 @@ const WorksManagement = () => {
       title: formData.title || '',
       type: formData.type || '',
       image: formData.image || '',
+      images: formData.images || [],
       description: formData.description || '',
       link: formData.link || '',
       featuredOnHome: Boolean(formData.featuredOnHome),
@@ -139,6 +143,11 @@ const WorksManagement = () => {
                     Show on Home
                   </span>
                 )}
+                {(work.images?.length ?? 0) > 1 && (
+                  <span className="rounded-full border border-white/10 bg-black/45 px-3 py-1 text-[10px] font-semibold uppercase tracking-[0.2em] text-white">
+                    {work.images!.length} images
+                  </span>
+                )}
               </div>
 
               <div className="absolute inset-x-0 bottom-0 px-5 pb-4">
@@ -221,6 +230,47 @@ const WorksManagement = () => {
               placeholder="Drop cover image here or click to browse"
               previewShape="rect"
             />
+          </div>
+
+          <div className="admin-form-block rounded-[28px] p-5 sm:p-6">
+            <div className="mb-4">
+              <h3 className="text-base font-medium text-white">Project gallery</h3>
+              <p className="mt-1 text-sm text-gray-500">Add multiple screenshots for this project. They cycle automatically on the Works page card, and the cover image is used on home cards and previews.</p>
+            </div>
+            {(formData.images || []).length > 0 && (
+              <div className="mb-4 grid grid-cols-2 gap-3 sm:grid-cols-4">
+                {(formData.images || []).map((img, index) => (
+                  <div key={`${img}-${index}`} className="relative overflow-hidden rounded-2xl border border-[var(--admin-border)] bg-white">
+                    <img src={img} alt={`Gallery ${index + 1}`} className="aspect-video w-full object-cover" />
+                    <button
+                      type="button"
+                      onClick={() => setFormData({ ...formData, images: (formData.images || []).filter((_, i) => i !== index) })}
+                      className="absolute right-2 top-2 rounded-full bg-red-500 px-2.5 py-1 text-[10px] font-semibold text-white hover:bg-red-600"
+                    >
+                      Remove
+                    </button>
+                  </div>
+                ))}
+              </div>
+            )}
+            <ImageDropzone
+              value={newGalleryImage}
+              onChange={setNewGalleryImage}
+              placeholder="Drop a gallery image here or click to browse"
+              previewShape="rect"
+            />
+            <button
+              type="button"
+              onClick={() => {
+                const value = newGalleryImage.trim();
+                if (!value) return;
+                setFormData({ ...formData, images: [...(formData.images || []), value] });
+                setNewGalleryImage('');
+              }}
+              className="admin-secondary-btn mt-3 rounded-xl px-4 py-2.5 text-sm font-medium"
+            >
+              Add to gallery
+            </button>
           </div>
 
           <div className="admin-form-block rounded-[28px] p-5 sm:p-6">

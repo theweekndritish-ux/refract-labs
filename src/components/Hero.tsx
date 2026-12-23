@@ -136,7 +136,7 @@ const Hero = () => {
               }}
             >
               <span className="w-2 h-2 rounded-full animate-pulse" style={{ background: '#e07030' }} />
-              <span className="text-gray-300 font-medium">2 more Q1 spots available</span>
+              <span className="text-gray-300 font-medium">Open to new opportunities</span>
             </div>
 
             {/* Heading */}
@@ -151,9 +151,9 @@ const Hero = () => {
                 marginTop: '16px',
               }}
             >
-              <span className="word inline-block">Defining</span>
+              <span className="word inline-block">Ritish</span>
               <br />
-              <span className="word inline-block">Digital Identity</span>
+              <span className="word inline-block">Sharma</span>
             </h1>
 
             {/* Subtext */}
@@ -167,8 +167,8 @@ const Hero = () => {
                 lineHeight: 1.7,
               }}
             >
-              We merge the precision of code with the power of design,
-              orchestrating a single identity that signals authority everywhere.
+              Full Stack Software Engineer with 2+ years of experience building
+              AI-powered SaaS applications with Vue.js, React, TypeScript, Java/Spring Boot and Node.js.
             </p>
 
             {/* CTAs */}
@@ -193,7 +193,7 @@ const Hero = () => {
                     fontSize: isMobile ? '14px' : '15px',
                   }}
                 >
-                  Work With Us
+                  Contact
                 </button>
               </Link>
               <ExploreServicesButton style={{ fontSize: isMobile ? '14px' : '15px' }} />

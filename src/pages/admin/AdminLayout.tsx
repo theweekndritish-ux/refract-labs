@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { Home, Users, Briefcase, MessageSquare, Inbox, LogOut, Bell, Search, Menu, X, ChevronsRight, ChevronDown } from 'lucide-react';
+import { Home, Users, Briefcase, MessageSquare, Inbox, LogOut, Bell, Search, Menu, X, ChevronsRight, ChevronDown, Sparkles } from 'lucide-react';
 import { Link, Outlet, useLocation, useNavigate } from 'react-router-dom';
 import { Helmet } from 'react-helmet-async';
 import { verifyToken, logoutAdmin } from '../../lib/content-store';
@@ -7,7 +7,8 @@ import { verifyToken, logoutAdmin } from '../../lib/content-store';
 const NAV_ITEMS = [
   { label: 'Dashboard', path: '/admin/dashboard', icon: Home },
   { label: 'Team', path: '/admin/team', icon: Users },
-  { label: 'Works', path: '/admin/works', icon: Briefcase },
+  { label: 'Projects', path: '/admin/works', icon: Briefcase },
+  { label: 'Skills', path: '/admin/skills', icon: Sparkles },
   { label: 'Testimonials', path: '/admin/testimonials', icon: MessageSquare },
   { label: 'Leads', path: '/admin/leads', icon: Inbox },
 ];
@@ -43,7 +44,8 @@ const AdminLayout = () => {
   const pageMeta: Record<string, { label: string }> = {
     '/admin/dashboard': { label: 'Dashboard' },
     '/admin/team': { label: 'Team Management' },
-    '/admin/works': { label: 'Works Management' },
+    '/admin/works': { label: 'Projects Management' },
+    '/admin/skills': { label: 'Skills & Resume' },
     '/admin/testimonials': { label: 'Testimonials' },
     '/admin/leads': { label: 'Leads' },
   };
@@ -57,7 +59,7 @@ const AdminLayout = () => {
   return (
     <div className="admin-shell-bg flex min-h-screen">
       <Helmet>
-        <title>Admin — RefractLabs</title>
+        <title>Admin — Refract Labs</title>
         <meta name="robots" content="noindex, nofollow, noarchive, nosnippet" />
         <meta name="googlebot" content="noindex, nofollow" />
       </Helmet>
@@ -89,7 +91,7 @@ const AdminLayout = () => {
                 </div>
                 {!sidebarCollapsed && (
                   <div className="transition-opacity duration-200">
-                    <span className="block text-sm font-semibold" style={{ color: 'var(--admin-text)' }}>RefractLabs</span>
+                    <span className="block text-sm font-semibold" style={{ color: 'var(--admin-text)' }}>Refract Labs</span>
                     <span className="block text-xs" style={{ color: 'var(--admin-text-muted)' }}>Admin Panel</span>
                   </div>
                 )}

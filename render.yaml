@@ -1,0 +1,28 @@
+services:
+  - type: web
+    name: refract-labs
+    runtime: node
+    plan: free
+    region: singapore
+    buildCommand: npm install --include=dev && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: 22.12.0
+      - key: MONGODB_URI
+        sync: false
+      - key: JWT_SECRET
+        sync: false
+      - key: SMTP_EMAIL
+        value: hello.refractlabs@gmail.com
+      - key: SMTP_PASSWORD
+        sync: false
+      - key: LEAD_NOTIFICATION_EMAIL
+        value: ritishfj@gmail.com
+      - key: CLOUDINARY_CLOUD_NAME
+        sync: false
+      - key: CLOUDINARY_API_KEY
+        sync: false
+      - key: CLOUDINARY_API_SECRET
+        sync: false

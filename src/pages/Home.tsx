@@ -8,7 +8,6 @@ import Services from '../components/Services';
 import SelectedWork from '../components/SelectedWork';
 import ImpactAtScale from '../components/ImpactAtScale';
 import BuildEnvironment from '../components/BuildEnvironment';
-import Testimonials from '../components/Testimonials';
 import CTASection from '../components/CTASection';
 import Footer from '../components/Footer';
 import SEO from '../components/SEO';
@@ -39,9 +38,9 @@ const Home = () => {
   return (
     <div style={{ width: '100%', minHeight: '100vh' }}>
       <SEO
-        title="Web Development, UI/UX Design & Social Media Management Agency"
-        description="RefractLabs is a premium digital agency building high-performance websites, UI/UX products and social media strategies. Partner with us to turn ideas into measurable growth."
-        keywords="web development agency, UI UX design agency, social media management, React development, Next.js developers, digital agency India, product design studio, creative agency"
+        title="Ritish Sharma"
+        description="Ritish Sharma is a Full Stack Software Engineer with 2+ years of experience building AI-powered SaaS applications with Vue.js, React, TypeScript, Java/Spring Boot and Node.js."
+        keywords="Ritish Sharma, full stack software engineer, AI GenAI applications, Vue.js, React, TypeScript, Spring Boot, Node.js, portfolio, Refract Labs"
         url="/"
         schema={[
           {
@@ -49,7 +48,7 @@ const Home = () => {
             '@type': 'WebPage',
             '@id': 'https://refractlabs.com/#webpage',
             url: 'https://refractlabs.com/',
-            name: 'RefractLabs — Web Development, UI/UX Design & Social Media Management Agency',
+            name: 'Ritish Sharma — Full Stack Software Engineer | AI / GenAI Applications',
             isPartOf: { '@id': 'https://refractlabs.com/#website' },
             about: { '@id': 'https://refractlabs.com/#organization' },
             primaryImageOfPage: 'https://refractlabs.com/og-image.png',
@@ -58,26 +57,26 @@ const Home = () => {
           {
             '@context': 'https://schema.org',
             '@type': 'Service',
-            serviceType: 'Web Development',
+            serviceType: 'Full-Stack Development',
             provider: { '@id': 'https://refractlabs.com/#organization' },
             areaServed: 'Worldwide',
-            description: 'High-performance websites and web applications built with React, Next.js and modern web technologies.',
+            description: 'End-to-end web applications with Vue.js, React, TypeScript, Spring Boot and Node.js.',
           },
           {
             '@context': 'https://schema.org',
             '@type': 'Service',
-            serviceType: 'UI/UX Design',
+            serviceType: 'AI / GenAI Integration',
             provider: { '@id': 'https://refractlabs.com/#organization' },
             areaServed: 'Worldwide',
-            description: 'Product design, user research, design systems and interaction design that scale across platforms.',
+            description: 'LLM integrations with OpenAI, Claude, Gemini, ElevenLabs, RunwayML and Fal AI with retry and fallback logic.',
           },
           {
             '@context': 'https://schema.org',
             '@type': 'Service',
-            serviceType: 'Social Media Management',
+            serviceType: 'Backend & APIs',
             provider: { '@id': 'https://refractlabs.com/#organization' },
             areaServed: 'Worldwide',
-            description: 'Content creation, campaign management and community growth across every platform that matters.',
+            description: 'Spring Boot and Node.js REST APIs, microservices, Stripe billing, JWT/OAuth and webhooks.',
           },
         ]}
       />
@@ -99,7 +98,6 @@ const Home = () => {
       <div style={DEFER_STYLE}><SelectedWork /></div>
       <div style={DEFER_STYLE}><ImpactAtScale /></div>
       <div style={DEFER_STYLE}><BuildEnvironment /></div>
-      <div style={DEFER_STYLE}><Testimonials /></div>
       <div style={DEFER_STYLE}><CTASection /></div>
       <Footer />
     </div>

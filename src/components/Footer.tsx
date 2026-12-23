@@ -69,14 +69,15 @@ const Footer = () => {
 
   const websiteLinks = [
     { label: 'HOME', href: '/' },
-    { label: 'SERVICES', href: '/#services' },
+    { label: 'PROJECTS', href: '/works' },
+    { label: 'SKILLS', href: '/skills' },
     { label: 'ABOUT', href: '/about' },
-    { label: 'WORK WITH US', href: '/contact' },
+    { label: 'CONTACT', href: '/contact' },
   ];
-  const legalLinks = [
-    { label: 'TERMS OF SERVICE', href: '/terms-of-service' },
-    { label: 'PRIVACY POLICY', href: '/privacy-policy' },
-    { label: 'COOKIE POLICY', href: '/cookie-policy' },
+  const connectLinks = [
+    { label: 'LINKEDIN', href: 'https://linkedin.com/in/ritish-sharma-qstn' },
+    { label: 'GITHUB', href: 'https://github.com/ritishsharma69' },
+    { label: 'EMAIL', href: 'mailto:ritishfj@gmail.com' },
   ];
 
   return (
@@ -214,7 +215,7 @@ const Footer = () => {
           ))}
         </div>
 
-        {/* Right column - LEGAL */}
+        {/* Right column - CONNECT */}
         <div style={{ display: 'flex', flexDirection: 'column', gap: 0, alignItems: 'flex-end' }}>
           <span
             className="footer-nav-item"
@@ -227,9 +228,9 @@ const Footer = () => {
               marginBottom: '20px',
             }}
           >
-            LEGAL
+            CONNECT
           </span>
-          {legalLinks.map((link) => (
+          {connectLinks.map((link) => (
             <a
               key={link.label}
               href={link.href}
@@ -292,7 +293,7 @@ const Footer = () => {
             maxWidth: isMobile ? '280px' : 'none',
           }}
         >
-          COPYRIGHT © 2026 PULSE PARTNERS AI LLC DBA REFRACT LABS. ALL RIGHTS RESERVED
+          COPYRIGHT © 2026 REFRACT LABS. ALL RIGHTS RESERVED
         </span>
 
         {/* Contact link */}

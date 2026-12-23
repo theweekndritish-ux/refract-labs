@@ -123,13 +123,13 @@ const ShaderHero: React.FC<ShaderHeroProps> = ({ children, className = '' }) => 
   }, []);
 
   return (
-    <div className={`relative w-full h-screen overflow-hidden bg-black ${className}`}>
+    <div className={`relative w-full min-h-screen overflow-hidden bg-black ${className}`}>
       <canvas
         ref={canvasRef}
-        className="absolute inset-0 w-full h-full object-contain"
+        className="absolute inset-0 w-full h-full object-cover"
         style={{ background: 'black', touchAction: 'none' }}
       />
-      <div className="absolute inset-0 z-10 flex flex-col items-center justify-center">
+      <div className="relative z-10 flex min-h-screen w-full flex-col items-center justify-center">
         {children}
       </div>
     </div>

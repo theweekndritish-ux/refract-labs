@@ -339,7 +339,7 @@ const BuildEnvironment = () => {
               lineHeight: 1.15,
               margin: 0,
             }}>
-              The build environment.
+              My build environment.
             </h2>
             <p style={{
               color: 'rgba(156,163,175,0.9)',
@@ -348,7 +348,7 @@ const BuildEnvironment = () => {
               marginTop: isMobile ? '12px' : '16px',
               maxWidth: '320px',
             }}>
-              A proven stack for speed and scale. We leverage these tools to ensure reliability and uncompromising polish.
+              The tools I reach for every day to ship fast, reliable and polished work.
             </p>
             <Link to="/contact" onClick={() => window.scrollTo(0, 0)}>
               <button style={{
@@ -365,7 +365,7 @@ const BuildEnvironment = () => {
                 transition: 'transform 0.2s ease, box-shadow 0.2s ease',
                 boxShadow: '0 4px 20px rgba(194,98,42,0.3)',
               }}>
-                Start a project
+                Let's build together
               </button>
             </Link>
           </div>

@@ -66,8 +66,8 @@ const Navbar = () => {
   const mobileLinks = [
     { label: 'Home', href: '/' },
     { label: 'About', href: '/about' },
-    { label: 'Works', href: '/works' },
-    { label: 'Testimonials', href: '/testimonials' },
+    { label: 'Projects', href: '/works' },
+    { label: 'Skills', href: '/skills' },
   ];
 
   return (
@@ -116,8 +116,8 @@ const Navbar = () => {
           <>
             <Link to="/" className={`nav-link ${location.pathname === '/' ? 'active' : ''}`}>Home</Link>
             <Link to="/about" className={`nav-link ${location.pathname === '/about' ? 'active' : ''}`}>About</Link>
-            <Link to="/works" className={`nav-link ${location.pathname === '/works' ? 'active' : ''}`}>Works</Link>
-            <Link to="/testimonials" className={`nav-link ${location.pathname === '/testimonials' ? 'active' : ''}`}>Testimonials</Link>
+            <Link to="/works" className={`nav-link ${location.pathname === '/works' ? 'active' : ''}`}>Projects</Link>
+            <Link to="/skills" className={`nav-link ${location.pathname === '/skills' ? 'active' : ''}`}>Skills</Link>
           </>
         )}
       </div>
@@ -135,7 +135,7 @@ const Navbar = () => {
               transform: 'translateY(-50%)',
             }}
           >
-            Work With Us
+            Contact
           </button>
         </Link>
       )}
@@ -294,7 +294,7 @@ const Navbar = () => {
                   letterSpacing: '0.5px',
                 }}
               >
-                Work With Us
+                Contact
               </button>
             </Link>
           </div>

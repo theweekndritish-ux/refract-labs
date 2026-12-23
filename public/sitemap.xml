@@ -27,12 +27,12 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://refractlabs.com/works" />
   </url>
   <url>
-    <loc>https://refractlabs.com/testimonials</loc>
+    <loc>https://refractlabs.com/skills</loc>
     <lastmod>2026-04-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://refractlabs.com/testimonials" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://refractlabs.com/testimonials" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://refractlabs.com/skills" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://refractlabs.com/skills" />
   </url>
   <url>
     <loc>https://refractlabs.com/contact</loc>
@@ -41,23 +41,5 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://refractlabs.com/contact" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://refractlabs.com/contact" />
-  </url>
-  <url>
-    <loc>https://refractlabs.com/privacy-policy</loc>
-    <lastmod>2026-04-18</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://refractlabs.com/terms-of-service</loc>
-    <lastmod>2026-04-18</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://refractlabs.com/cookie-policy</loc>
-    <lastmod>2026-04-18</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
   </url>
 </urlset>

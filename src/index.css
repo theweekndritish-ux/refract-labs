@@ -74,6 +74,12 @@ body {
   transition: all 0.3s ease;
 }
 .nav-link:hover { color: white; }
+.nav-link.active {
+  color: white;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 9999px;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.08);
+}
 
 .cta-btn {
   padding: 12px 24px;
@@ -198,6 +204,29 @@ body {
 .admin-shell-bg::before {
   display: none;
 }
+
+/* Restore spacing utilities overridden by the global reset on the admin dashboard */
+.admin-dashboard {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+.admin-dashboard .p-6 { padding: 24px; }
+.admin-dashboard .p-7 { padding: 28px; }
+.admin-dashboard .p-2\.5 { padding: 10px; }
+.admin-dashboard .px-3 { padding-left: 12px; padding-right: 12px; }
+.admin-dashboard .py-1 { padding-top: 4px; padding-bottom: 4px; }
+.admin-dashboard .py-2\.5 { padding-top: 10px; padding-bottom: 10px; }
+.admin-dashboard .py-4 { padding-top: 16px; padding-bottom: 16px; }
+.admin-dashboard .mb-1 { margin-bottom: 4px; }
+.admin-dashboard .mb-2 { margin-bottom: 8px; }
+.admin-dashboard .mb-5 { margin-bottom: 20px; }
+.admin-dashboard .mb-6 { margin-bottom: 24px; }
+.admin-dashboard .mt-0\.5 { margin-top: 2px; }
+.admin-dashboard .mt-2 { margin-top: 8px; }
+.admin-dashboard .space-y-6 > :not([hidden]) ~ :not([hidden]) { margin-top: 24px; }
+.admin-dashboard .space-y-5 > :not([hidden]) ~ :not([hidden]) { margin-top: 20px; }
+.admin-dashboard .space-y-3 > :not([hidden]) ~ :not([hidden]) { margin-top: 12px; }
 
 /* Cards */
 .admin-card {

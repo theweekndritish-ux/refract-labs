@@ -1,10 +1,5 @@
 import type { CSSProperties } from 'react';
-import { useLocation, useNavigate } from 'react-router-dom';
-import {
-  CAPABILITIES_HASH,
-  CAPABILITIES_ROUTE,
-  scrollToCapabilitiesSection,
-} from '../lib/capabilities-navigation';
+import { useNavigate } from 'react-router-dom';
 
 type ExploreServicesButtonProps = {
   className?: string;
@@ -31,22 +26,12 @@ const ExploreServicesButton = ({
   style,
   iconClassName = 'w-4 h-4 transition-transform group-hover:translate-x-1.5',
   iconStyle,
-  text = 'Explore our services',
+  text = 'Explore my skills',
 }: ExploreServicesButtonProps) => {
-  const location = useLocation();
   const navigate = useNavigate();
 
   const handleClick = () => {
-    if (location.pathname === '/about') {
-      if (location.hash !== CAPABILITIES_HASH) {
-        navigate(CAPABILITIES_ROUTE, { replace: true });
-      }
-
-      window.setTimeout(() => scrollToCapabilitiesSection(), 0);
-      return;
-    }
-
-    navigate(CAPABILITIES_ROUTE);
+    navigate('/skills');
   };
 
   return (

@@ -4,7 +4,6 @@ import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import ExploreServicesButton from '../components/ExploreServicesButton';
 import Navbar from '../components/Navbar';
-import { TestimonialCarousel } from '../components/ui/profile-card-testimonial-carousel';
 import VerticalTabs from '../components/ui/vertical-tabs';
 import ConfettiBackground from '../components/ui/confetti-background';
 import CTASection from '../components/CTASection';
@@ -111,9 +110,9 @@ const About = () => {
   return (
     <div style={{ width: '100%', minHeight: '100vh', background: '#080808', position: 'relative', overflow: 'hidden' }}>
       <SEO
-        title="About Us"
-        description="Meet RefractLabs — a team of engineers, designers and strategists building high-performance websites, UI/UX products and social media programs for ambitious brands."
-        keywords="about RefractLabs, web development team, UI UX design agency, social media agency, digital transformation, creative studio"
+        title="About Ritish Sharma"
+        description="Meet Ritish Sharma — a Full Stack Software Engineer with 2+ years of experience building AI-powered SaaS applications with Vue.js, React, TypeScript, Java/Spring Boot and Node.js."
+        keywords="Ritish Sharma, full stack engineer, AI GenAI developer, Vue.js developer, React developer, Spring Boot, Node.js"
         url="/about"
         breadcrumbs={[
           { name: 'Home', url: '/' },
@@ -124,7 +123,7 @@ const About = () => {
           '@type': 'AboutPage',
           '@id': 'https://refractlabs.com/about#webpage',
           url: 'https://refractlabs.com/about',
-          name: 'About RefractLabs',
+          name: 'About Ritish Sharma',
           isPartOf: { '@id': 'https://refractlabs.com/#website' },
           about: { '@id': 'https://refractlabs.com/#organization' },
           inLanguage: 'en-US',
@@ -160,7 +159,7 @@ const About = () => {
           maxWidth: '600px',
           margin: 0,
         }}>
-          Working with those<br />who set the standard
+          Building AI-powered<br />digital products
         </h1>
         <p style={{
           fontSize: isMobile ? '14px' : '16px',
@@ -171,39 +170,82 @@ const About = () => {
           marginLeft: 'auto',
           marginRight: 'auto',
         }}>
-          Across media, technology, and high-visibility environments.
+          Full Stack Software Engineer with 2+ years of experience across Vue.js, React, TypeScript, Java/Spring Boot and Node.js.
         </p>
         {/* CTAs */}
         <div style={{ display: 'flex', gap: '20px', marginTop: '32px', flexWrap: 'wrap', justifyContent: 'center' }}>
-          <Link to="/contact" onClick={() => window.scrollTo(0, 0)}><button className="hero-cta-btn">Work With Us</button></Link>
+          <Link to="/contact" onClick={() => window.scrollTo(0, 0)}><button className="hero-cta-btn">Contact</button></Link>
           <ExploreServicesButton />
         </div>
       </div>
 
-      {/* Team Section - Testimonial Carousel */}
-      <div style={{ padding: isMobile ? '28px 16px 20px' : '56px 80px 28px', position: 'relative', zIndex: 1 }}>
-        <div style={{ textAlign: 'center', marginBottom: isMobile ? '24px' : '28px' }}>
-          <h2 style={{
-            fontFamily: 'Space Grotesk, sans-serif',
-            fontSize: isMobile ? '28px' : '42px',
-            fontWeight: 700,
-            color: 'white',
-            marginBottom: '16px',
-          }}>
-            Meet The Team
-          </h2>
-          <p style={{
-            fontSize: isMobile ? '14px' : '16px',
-            color: '#888',
-            maxWidth: '500px',
-            margin: '0 auto',
-            lineHeight: 1.7,
-          }}>
-            The people behind Refract Labs
-          </p>
+      {/* About Me Section */}
+      <section style={{ padding: isMobile ? '36px 20px 20px' : '72px 80px 32px', position: 'relative', zIndex: 1 }}>
+        <div style={{ maxWidth: '1120px', margin: '0 auto' }}>
+          <div style={{ textAlign: 'center', marginBottom: isMobile ? '28px' : '40px' }}>
+            <span style={{ display: 'block', fontSize: '11px', fontWeight: 600, color: '#c2622a', letterSpacing: '0.25em', textTransform: 'uppercase', marginBottom: '12px' }}>Who I Am</span>
+            <h2 style={{ fontFamily: 'Space Grotesk, sans-serif', fontSize: isMobile ? '28px' : '42px', fontWeight: 700, color: 'white', margin: 0 }}>About Me</h2>
+            <p style={{ fontSize: isMobile ? '14px' : '16px', color: '#888', maxWidth: '500px', margin: '12px auto 0', lineHeight: 1.7 }}>
+              Ritish Sharma — Full Stack Software Engineer
+            </p>
+          </div>
+
+          <div style={{ display: 'grid', gridTemplateColumns: isMobile ? '1fr' : '0.85fr 1.15fr', gap: isMobile ? '18px' : '26px', alignItems: 'stretch' }}>
+            <div style={{
+              position: 'relative',
+              overflow: 'hidden',
+              borderRadius: '24px',
+              border: '1px solid rgba(255,255,255,0.08)',
+              background: 'radial-gradient(circle at 30% 20%, rgba(194,98,42,0.22), transparent 55%), #101012',
+              minHeight: isMobile ? '280px' : '420px',
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'center',
+              padding: '36px',
+            }}>
+              <img src="/ritish-sharma.png" alt="Ritish Sharma" style={{ width: 'auto', maxWidth: '100%', maxHeight: isMobile ? '260px' : '390px', objectFit: 'contain', objectPosition: 'bottom center', display: 'block' }} />
+              <div style={{ position: 'absolute', inset: 0, background: 'linear-gradient(180deg, transparent 55%, rgba(0,0,0,0.72) 100%)' }} />
+              <div style={{ position: 'absolute', left: '24px', bottom: '22px', right: '24px' }}>
+                <p style={{ fontFamily: 'Space Grotesk, sans-serif', fontSize: '20px', fontWeight: 700, color: 'white', margin: 0 }}>Ritish Sharma</p>
+                <p style={{ fontSize: '11px', fontWeight: 600, color: '#c2622a', letterSpacing: '0.18em', textTransform: 'uppercase', margin: '6px 0 0' }}>Full Stack Software Engineer</p>
+              </div>
+            </div>
+
+            <div style={{ borderRadius: '24px', border: '1px solid rgba(255,255,255,0.08)', background: '#111113', padding: isMobile ? '24px' : '36px', display: 'flex', flexDirection: 'column', justifyContent: 'center' }}>
+              <p style={{ fontSize: isMobile ? '14px' : '15px', lineHeight: 1.9, color: '#b5b5b5', margin: 0 }}>
+                Full Stack Software Engineer with <span style={{ color: 'white', fontWeight: 600 }}>2+ years</span> of experience building <span style={{ color: 'white', fontWeight: 600 }}>AI-powered SaaS applications</span> using Vue.js, React, TypeScript, Java/Spring Boot and Node.js. I integrate LLMs like OpenAI GPT-4, Claude, Gemini, ElevenLabs, RunwayML and Fal AI, build Stripe billing and REST APIs, and ship responsive, high-performance interfaces.
+              </p>
+
+              <div style={{ display: 'grid', gridTemplateColumns: 'repeat(2, minmax(0, 1fr))', gap: '10px', marginTop: '24px' }}>
+                {[
+                  { label: 'Experience', value: '2+ Years' },
+                  { label: 'Education', value: 'B.E. CSE · CGPA 9.4' },
+                  { label: 'Location', value: 'Noida, India' },
+                  { label: 'Focus', value: 'AI / GenAI + Full Stack' },
+                ].map((item) => (
+                  <div key={item.label} style={{ borderRadius: '14px', border: '1px solid rgba(255,255,255,0.07)', background: 'rgba(255,255,255,0.03)', padding: '14px 16px' }}>
+                    <p style={{ fontSize: '10px', fontWeight: 600, color: '#777', letterSpacing: '0.18em', textTransform: 'uppercase', margin: 0 }}>{item.label}</p>
+                    <p style={{ fontSize: '14px', fontWeight: 600, color: 'white', margin: '6px 0 0' }}>{item.value}</p>
+                  </div>
+                ))}
+              </div>
+
+              <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px', marginTop: '22px' }}>
+                {['Vue.js 3', 'React', 'TypeScript', 'Java', 'Spring Boot', 'Node.js', 'OpenAI', 'MySQL', 'Docker'].map((skill) => (
+                  <span key={skill} style={{ borderRadius: '999px', border: '1px solid rgba(255,255,255,0.08)', background: 'rgba(255,255,255,0.03)', padding: '6px 12px', fontSize: '12px', color: '#d1d5db' }}>{skill}</span>
+                ))}
+              </div>
+
+              <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: '14px', marginTop: '26px' }}>
+                <Link to="/contact" onClick={() => window.scrollTo(0, 0)}><button className="hero-cta-btn" style={{ padding: '12px 24px', fontSize: '14px' }}>Contact</button></Link>
+                <Link to="/skills" onClick={() => window.scrollTo(0, 0)} style={{ fontSize: '14px', fontWeight: 600, color: 'white', textDecoration: 'none', borderBottom: '1px solid rgba(255,255,255,0.25)', paddingBottom: '2px' }}>View Skills →</Link>
+                <a href="https://linkedin.com/in/ritish-sharma-qstn" target="_blank" rel="noreferrer" style={{ fontSize: '13px', color: '#9ca3af', textDecoration: 'none' }}>LinkedIn ↗</a>
+                <a href="https://github.com/ritishsharma69" target="_blank" rel="noreferrer" style={{ fontSize: '13px', color: '#9ca3af', textDecoration: 'none' }}>GitHub ↗</a>
+              </div>
+            </div>
+          </div>
         </div>
-        <TestimonialCarousel />
-      </div>
+      </section>
 
       {/* Quote Section */}
       <div
@@ -225,7 +267,7 @@ const About = () => {
           maxWidth: '900px',
           margin: '0 auto',
         }}>
-          The Gap Between Reality And Perception... We Exist To Ensure No Great Company Is Held Back By A Quiet Digital Presence
+          2+ Years Building AI-Powered SaaS Applications... Turning Complex Requirements Into Fast, Reliable, User-Focused Products
         </h2>
       </div>
 

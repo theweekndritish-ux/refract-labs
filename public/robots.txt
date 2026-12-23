@@ -1,4 +1,4 @@
-# RefractLabs - robots.txt
+# Refract Labs - robots.txt
 
 # Default: allow everything except admin & API
 User-agent: *

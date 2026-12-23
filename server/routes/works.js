@@ -5,7 +5,7 @@ import auth from '../middleware/auth.js';
 const router = Router();
 
 // Helper to map mongoose doc to frontend shape
-const toDTO = (w) => ({ id: w._id, title: w.title, type: w.type, image: w.image, description: w.description, link: w.link, featuredOnHome: w.featuredOnHome });
+const toDTO = (w) => ({ id: w._id, title: w.title, type: w.type, image: w.image, images: w.images || [], description: w.description, link: w.link, featuredOnHome: w.featuredOnHome });
 
 // GET /api/works — public
 router.get('/', async (_req, res) => {

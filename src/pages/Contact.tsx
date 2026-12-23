@@ -65,9 +65,9 @@ const Contact = () => {
   return (
     <div style={{ width: '100%', minHeight: '100vh', background: '#080808' }}>
       <SEO
-        title="Contact RefractLabs — Start Your Project"
-        description="Talk to RefractLabs about your next web development, UI/UX design or social media management project. Get a fast response and a clear proposal within 24 hours."
-        keywords="contact RefractLabs, hire web developer, UI UX design consultation, social media agency contact, project inquiry, digital agency quote"
+        title="Contact"
+        description="Get in touch with Ritish Sharma about a role, project or collaboration. Have a question or an idea in mind? I'd love to hear from you."
+        keywords="contact Ritish Sharma, full stack software engineer contact, hire full stack developer, AI GenAI developer, Vue.js React developer"
         url="/contact"
         breadcrumbs={[
           { name: 'Home', url: '/' },
@@ -78,7 +78,7 @@ const Contact = () => {
           '@type': 'ContactPage',
           '@id': 'https://refractlabs.com/contact#webpage',
           url: 'https://refractlabs.com/contact',
-          name: 'Contact RefractLabs',
+          name: 'Contact Ritish Sharma',
           isPartOf: { '@id': 'https://refractlabs.com/#website' },
           about: { '@id': 'https://refractlabs.com/#organization' },
           inLanguage: 'en-US',
@@ -89,7 +89,7 @@ const Contact = () => {
               '@type': 'ContactPoint',
               contactType: 'customer service',
               telephone: '+91-76819-09401',
-              email: 'hello.refractlabs@gmail.com',
+              email: 'ritishfj@gmail.com',
               areaServed: 'IN',
               availableLanguage: ['English', 'Hindi'],
             },
@@ -109,7 +109,7 @@ const Contact = () => {
             flexDirection: isMobile ? 'column' : 'row',
             alignItems: 'center',
             justifyContent: 'space-between',
-            padding: isMobile ? '100px 24px 40px' : '80px 80px 60px',
+            padding: isMobile ? '124px 24px 48px' : '150px 80px 80px',
             gap: isMobile ? '40px' : '60px',
           }}
         >
@@ -123,7 +123,7 @@ const Contact = () => {
               lineHeight: 1.1,
               marginBottom: '24px',
             }}>
-              Work With Us
+              Contact Me
             </h1>
             <p style={{
               fontSize: isMobile ? '14px' : '16px',
@@ -131,11 +131,11 @@ const Contact = () => {
               lineHeight: 1.7,
               marginBottom: '40px',
             }}>
-              Have a vision in mind? Let's explore how we can bring it to life.
+              Have a project or role in mind? I'd love to hear about it and see how I can help.
             </p>
 
             {/* Contact Cards */}
-            <div style={{ display: 'flex', flexDirection: 'column', gap: '16px' }}>
+            <div style={{ display: 'grid', gridTemplateColumns: isMobile ? '1fr' : 'repeat(2, minmax(0, 1fr))', gap: '12px' }}>
               <ContactCard
                 label="PHONE"
                 value="+91 76819 09401"
@@ -143,12 +143,22 @@ const Contact = () => {
               />
               <ContactCard
                 label="EMAIL"
-                value="hello.refractlabs@gmail.com"
-                href="mailto:hello.refractlabs@gmail.com"
+                value="ritishfj@gmail.com"
+                href="mailto:ritishfj@gmail.com"
               />
               <ContactCard
-                label="ADDRESS"
-                value="Patiala, Punjab, India"
+                label="LINKEDIN"
+                value="ritish-sharma-qstn"
+                href="https://linkedin.com/in/ritish-sharma-qstn"
+              />
+              <ContactCard
+                label="GITHUB"
+                value="ritishsharma69"
+                href="https://github.com/ritishsharma69"
+              />
+              <ContactCard
+                label="LOCATION"
+                value="Noida, India"
               />
             </div>
           </div>
@@ -176,7 +186,7 @@ const Contact = () => {
                 Get In Touch
               </h3>
               <p style={{ fontSize: '13px', color: 'rgba(255,255,255,0.5)', marginBottom: '8px' }}>
-                Fill in your details and we'll reach out to you shortly.
+                Fill in your details and I'll get back to you shortly.
               </p>
 
               <input
@@ -255,7 +265,7 @@ const Contact = () => {
 const ContactCard = ({ label, value, href }: { label: string; value: string; href?: string }) => {
   const content = (
     <div style={{
-      padding: '20px 24px',
+      padding: '16px 20px',
       background: 'rgba(0,0,0,0.45)',
       backdropFilter: 'blur(12px)',
       WebkitBackdropFilter: 'blur(12px)',

@@ -94,7 +94,7 @@ const Services = () => {
               textAlign: 'center',
             }}
           >
-            The full spectrum of core capabilities
+            What I bring to the table
           </h2>
           <p style={{
             fontSize: isMobile ? '14px' : '16px',
@@ -104,12 +104,12 @@ const Services = () => {
             margin: '16px auto 0',
             lineHeight: 1.7,
           }}>
-            We replace the need for multiple vendors. From brand identity to custom software,
-            we build the entire ecosystem your business runs on.
+            From front-end interfaces to back-end systems — I build complete,
+            polished digital products from idea to launch.
           </p>
           {/* CTAs */}
           <div style={{ display: 'flex', flexDirection: isMobile ? 'column' : 'row', alignItems: 'center', justifyContent: 'center', marginTop: isMobile ? '18px' : '24px', gap: isMobile ? '12px' : '20px' }}>
-            <Link to="/contact" onClick={() => window.scrollTo(0, 0)}><button className="hero-cta-btn" style={{ width: isMobile ? '100%' : 'auto' }}>Work With Us</button></Link>
+            <Link to="/contact" onClick={() => window.scrollTo(0, 0)}><button className="hero-cta-btn" style={{ width: isMobile ? '100%' : 'auto' }}>Contact</button></Link>
             <ExploreServicesButton style={{ fontSize: '15px' }} />
           </div>
         </div>
@@ -157,11 +157,11 @@ const Services = () => {
                   <path strokeWidth="1.5" d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
                 </svg>
                 <h3 style={{ fontFamily: 'Space Grotesk, sans-serif', fontSize: isMobile ? '22px' : '26px', fontWeight: 700, color: 'white', marginTop: '18px' }}>
-                  Web Development
+                  Full-Stack Development
                 </h3>
                 <p style={{ fontSize: '14px', color: '#888', lineHeight: 1.75, marginTop: '12px' }}>
-                  Transform concepts into <span style={{ fontWeight: 600, color: 'white' }}>high-performance</span> experiences.
-                  Engineering <span style={{ fontWeight: 600, color: 'white' }}>story-driven</span> websites and <span style={{ fontWeight: 600, color: 'white' }}>premium digital</span> products.
+                  I build <span style={{ fontWeight: 600, color: 'white' }}>end-to-end</span> web applications — from
+                  <span style={{ fontWeight: 600, color: 'white' }}>Vue 3</span> and <span style={{ fontWeight: 600, color: 'white' }}>React</span> interfaces to <span style={{ fontWeight: 600, color: 'white' }}>Spring Boot</span> APIs.
                 </p>
               </div>
               <div style={{ marginTop: isMobile ? '16px' : '0' }}><SeeMoreLink /></div>
@@ -205,7 +205,7 @@ const Services = () => {
                       <div style={{ flex: 1 }}>
                         <div style={{ fontSize: '6px', color: '#666', marginBottom: '4px' }}>150+</div>
                         <div style={{ width: '80px', height: '8px', background: '#ddd', borderRadius: '2px', marginBottom: '8px' }} />
-                        <div style={{ fontSize: '10px', fontWeight: 700, color: '#1a1a2e', marginBottom: '4px' }}>We Build Digital</div>
+                        <div style={{ fontSize: '10px', fontWeight: 700, color: '#1a1a2e', marginBottom: '4px' }}>I Build Digital</div>
                         <div style={{ fontSize: '14px', fontWeight: 700, color: '#1a1a2e' }}>Experiences</div>
                         <div style={{ width: '60px', height: '4px', background: '#7B5FD4', borderRadius: '2px', marginTop: '8px' }} />
                       </div>
@@ -268,10 +268,10 @@ const Services = () => {
                 <path strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zm0 0h12a2 2 0 002-2v-4a2 2 0 00-2-2h-2.343M11 7.343l1.657-1.657a2 2 0 012.828 0l2.829 2.829a2 2 0 010 2.828l-8.486 8.485M7 17h.01"/>
               </svg>
               <h3 style={{ fontFamily: 'Space Grotesk, sans-serif', fontSize: isMobile ? '22px' : '26px', fontWeight: 700, color: 'white', marginTop: '18px' }}>
-                Social Media Management
+                Frontend &amp; UI Engineering
               </h3>
               <p style={{ fontSize: '14px', color: '#888', lineHeight: 1.75, marginTop: '12px' }}>
-                We craft <span style={{ fontWeight: 600, color: 'white' }}>content</span>, run campaigns and grow communities across <span style={{ fontWeight: 600, color: 'white' }}>every platform that matters</span>.
+                I build <span style={{ fontWeight: 600, color: 'white' }}>responsive, high-performance</span> interfaces with <span style={{ fontWeight: 600, color: 'white' }}>Vue 3, React, TypeScript</span> and <span style={{ fontWeight: 600, color: 'white' }}>Tailwind CSS</span>.
               </p>
             </div>
             <div style={{ marginTop: '24px' }}><SeeMoreLink /></div>
@@ -322,7 +322,7 @@ const Services = () => {
             {/* TOP HALF - Code Editor */}
             <div style={{ height: '55%', background: '#0d0f14', padding: '20px 20px 0 20px', fontFamily: "'Fira Code', 'Courier New', monospace", fontSize: '11px', lineHeight: 1.6, overflow: 'hidden', position: 'relative' }}>
               <div style={{ display: 'flex' }}><span style={{ color: '#444', width: '24px', textAlign: 'right', paddingRight: '12px', userSelect: 'none' }}>15</span><span style={{ color: '#c586c0' }}>async function</span> <span style={{ color: '#dcdcaa' }}>initiateAgent</span><span style={{ color: '#d4d4d4' }}>() {'{'}</span></div>
-              <div style={{ display: 'flex' }}><span style={{ color: '#444', width: '24px', textAlign: 'right', paddingRight: '12px', userSelect: 'none' }}>16</span><span style={{ color: '#d4d4d4', paddingLeft: '16px' }}><span style={{ color: '#569cd6' }}>const</span> agent = <span style={{ color: '#569cd6' }}>new</span> <span style={{ color: '#4ec9b0' }}>RefractAI</span>({'{'}</span></div>
+              <div style={{ display: 'flex' }}><span style={{ color: '#444', width: '24px', textAlign: 'right', paddingRight: '12px', userSelect: 'none' }}>16</span><span style={{ color: '#d4d4d4', paddingLeft: '16px' }}><span style={{ color: '#569cd6' }}>const</span> agent = <span style={{ color: '#569cd6' }}>new</span> <span style={{ color: '#4ec9b0' }}>CreatorAI</span>({'{'}</span></div>
               <div style={{ display: 'flex' }}><span style={{ color: '#444', width: '24px', textAlign: 'right', paddingRight: '12px', userSelect: 'none' }}>17</span><span style={{ color: '#d4d4d4', paddingLeft: '32px' }}>model: <span style={{ color: '#ce9178' }}>"intelligence-v1"</span>,</span></div>
               <div style={{ display: 'flex' }}><span style={{ color: '#444', width: '24px', textAlign: 'right', paddingRight: '12px', userSelect: 'none' }}>18</span><span style={{ color: '#d4d4d4', paddingLeft: '32px' }}>context: <span style={{ color: '#ce9178' }}>"orchestration"</span></span></div>
               <div style={{ display: 'flex' }}><span style={{ color: '#444', width: '24px', textAlign: 'right', paddingRight: '12px', userSelect: 'none' }}>19</span><span style={{ color: '#d4d4d4', paddingLeft: '16px' }}>{'});'}</span></div>
@@ -355,10 +355,10 @@ const Services = () => {
             <div style={{ height: '45%', padding: '28px 32px', background: '#111113', borderTop: '1px solid rgba(255,255,255,0.06)' }}>
               <svg style={{ width: '18px', height: '18px', color: '#666' }} fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.5" d="M8 9l-3 3 3 3m8-6l3 3-3 3m-5-9l-2 12"/></svg>
               <h3 style={{ fontFamily: 'Space Grotesk, sans-serif', fontSize: '24px', fontWeight: 700, color: 'white', marginTop: '14px' }}>
-                Software / AI
+                Backend &amp; APIs
               </h3>
               <p style={{ fontSize: '14px', color: '#777', lineHeight: 1.7, marginTop: '12px' }}>
-                We replace <span style={{ fontWeight: 600, color: 'white' }}>manual processes</span> with <span style={{ fontWeight: 600, color: 'white' }}>intelligent</span> software tailored to your <span style={{ fontWeight: 600, color: 'white' }}>specific operations</span>.
+                I develop <span style={{ fontWeight: 600, color: 'white' }}>Spring Boot</span> and <span style={{ fontWeight: 600, color: 'white' }}>Node.js</span> REST APIs, microservices and secure integrations from <span style={{ fontWeight: 600, color: 'white' }}>JWT/OAuth to Stripe billing</span>.
               </p>
               <div style={{ marginTop: '20px' }}><SeeMoreLink /></div>
             </div>
@@ -417,10 +417,10 @@ const Services = () => {
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.5" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"/>
               </svg>
               <h3 style={{ fontFamily: 'Space Grotesk, sans-serif', fontSize: isMobile ? '22px' : '28px', fontWeight: 700, color: 'white', marginTop: '16px' }}>
-                3D Animation
+                AI / GenAI Integration
               </h3>
               <p style={{ fontSize: '14px', color: '#777', lineHeight: 1.7, marginTop: '14px' }}>
-                We build <span style={{ fontWeight: 600, color: 'white' }}>cinematic 3D assets</span> designed to give your brand a <span style={{ fontWeight: 600, color: 'white' }}>premium feel</span>.
+                I integrate <span style={{ fontWeight: 600, color: 'white' }}>OpenAI, Claude, Gemini</span> and other AI services with <span style={{ fontWeight: 600, color: 'white' }}>retry, error-handling and fallback</span> logic.
               </p>
               <div style={{ marginTop: '24px' }}><SeeMoreLink /></div>
             </div>

@@ -152,10 +152,10 @@ const ImpactAtScale = () => {
             letterSpacing: '-1.5px',
             margin: 0,
           }}>
-            Impact at scale
+            Impact so far
           </h2>
           <p style={{ fontSize: isMobile ? '14px' : '16px', color: '#888', marginTop: '12px' }}>
-            Design is subjective. Performance is not.
+            Design is subjective. Results are not.
           </p>
           {/* CTA Row */}
           <div style={{ marginTop: isMobile ? '18px' : '24px', display: 'flex', flexDirection: isMobile ? 'column' : 'row', alignItems: 'center', justifyContent: 'center', gap: isMobile ? '12px' : '20px' }}>
@@ -170,7 +170,7 @@ const ImpactAtScale = () => {
                 border: 'none',
                 cursor: 'pointer',
               }}>
-                Work With Us
+                Contact
               </button>
             </Link>
             <ExploreServicesButton style={{ fontSize: '14px', fontWeight: 500 }} />
@@ -187,7 +187,7 @@ const ImpactAtScale = () => {
           {/* Card 1 - ₹1 Cr+ Revenue */}
           <div style={{ ...cardBaseStyle, height: isMobile ? '280px' : '380px' }}>
             <div style={{ position: 'relative', zIndex: 1 }}>
-              <span style={{ color: '#888', fontSize: isMobile ? '12px' : '14px', fontWeight: 500 }}>Revenue Supported</span>
+              <span style={{ color: '#888', fontSize: isMobile ? '12px' : '14px', fontWeight: 500 }}>Years of Experience</span>
               <h3 style={{
                 color: 'white',
                 fontSize: isMobile ? '40px' : '56px',
@@ -196,10 +196,10 @@ const ImpactAtScale = () => {
                 marginTop: '8px',
                 margin: '8px 0 0 0',
               }}>
-                ₹1 Cr+
+                2+
               </h3>
               <p style={{ color: '#777', fontSize: isMobile ? '12px' : '14px', lineHeight: 1.7, marginTop: '12px', maxWidth: '280px' }}>
-                Systems backing <span style={{ color: 'white', fontWeight: 600 }}>7-figure revenue</span> brands. When performance is non-negotiable, <span style={{ color: 'white', fontWeight: 600 }}>we deliver</span>.
+                Full Stack Software Engineer building <span style={{ color: 'white', fontWeight: 600 }}>AI-powered SaaS applications</span> — from responsive frontends to <span style={{ color: 'white', fontWeight: 600 }}>Spring Boot APIs</span>.
               </p>
             </div>
             {/* Animated Bar Chart */}
@@ -239,7 +239,7 @@ const ImpactAtScale = () => {
             onMouseLeave={() => setCard2Hovered(false)}
           >
             <div style={{ position: 'relative', zIndex: 1 }}>
-              <span style={{ color: '#888', fontSize: isMobile ? '12px' : '14px', fontWeight: 500 }}>Industries Served</span>
+              <span style={{ color: '#888', fontSize: isMobile ? '12px' : '14px', fontWeight: 500 }}>Projects &amp; Pages</span>
               <h3 style={{
                 color: 'white',
                 fontSize: isMobile ? '40px' : '56px',
@@ -247,10 +247,10 @@ const ImpactAtScale = () => {
                 letterSpacing: '-2px',
                 margin: '8px 0 0 0',
               }}>
-                3+
+                10+
               </h3>
               <p style={{ color: '#777', fontSize: isMobile ? '12px' : '14px', lineHeight: 1.7, marginTop: '12px', maxWidth: '280px' }}>
-                <span style={{ color: 'white', fontWeight: 600 }}>Healthcare, E-commerce &amp; Travel</span> — niche-agnostic, <span style={{ color: 'white', fontWeight: 600 }}>results-focused</span>.
+                <span style={{ color: 'white', fontWeight: 600 }}>10+ responsive pages</span> across SaaS, healthcare and travel — shipped with a focus on <span style={{ color: 'white', fontWeight: 600 }}>performance and usability</span>.
               </p>
             </div>
             {/* Floating White Card - hidden on mobile */}
@@ -282,7 +282,7 @@ const ImpactAtScale = () => {
                 </div>
                 {/* Links Row */}
                 <div style={{ padding: '6px 12px', fontSize: '8px', color: 'black' }}>
-                  Contact Us ↗
+                  Contact Me ↗
                 </div>
                 {/* Pink Gradient Box */}
                 <div style={{
@@ -329,7 +329,7 @@ const ImpactAtScale = () => {
 
             {/* Left Text */}
             <div style={{ position: 'relative', zIndex: 1 }}>
-              <span style={{ color: '#9ca3af', fontSize: isMobile ? '12px' : '14px', fontWeight: 500 }}>Full Growth Stack</span>
+              <span style={{ color: '#9ca3af', fontSize: isMobile ? '12px' : '14px', fontWeight: 500 }}>Full-Stack &amp; AI</span>
               <h3 style={{
                 color: 'white',
                 fontSize: isMobile ? '40px' : '64px',
@@ -341,7 +341,7 @@ const ImpactAtScale = () => {
                 End-to-End
               </h3>
               <p style={{ color: '#9ca3af', fontSize: isMobile ? '13px' : '15px', lineHeight: 1.6, marginTop: '14px', maxWidth: '380px', fontStyle: 'italic' }}>
-                Websites, apps, social &amp; paid ads — one partner for your complete digital presence.
+                Vue 3, React, Java/Spring Boot, Node.js &amp; LLM integrations — everything needed to ship a complete product.
               </p>
             </div>
 

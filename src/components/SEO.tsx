@@ -21,15 +21,15 @@ interface SEOProps {
   schema?: Record<string, unknown> | Record<string, unknown>[];
 }
 
-const SITE_NAME = 'RefractLabs';
-const DEFAULT_TAGLINE = 'Web Development, UI/UX Design & Social Media Management Agency';
-const DEFAULT_DESC = 'RefractLabs is a premium digital agency building high-performance websites, UI/UX experiences and social media strategies that turn ideas into measurable growth.';
+const SITE_NAME = 'Refract Labs';
+const DEFAULT_TAGLINE = 'Full Stack Software Engineer | AI / GenAI Applications';
+const DEFAULT_DESC = 'Ritish Sharma is a Full Stack Software Engineer with 2+ years of experience building AI-powered SaaS applications with Vue.js, React, TypeScript, Java/Spring Boot and Node.js.';
 const DEFAULT_IMAGE = 'https://refractlabs.com/og-image.png';
-const DEFAULT_IMAGE_ALT = 'RefractLabs — Digital Agency for Web, Design & Social Media';
+const DEFAULT_IMAGE_ALT = 'Ritish Sharma — Full Stack Software Engineer | AI / GenAI Applications';
 const BASE_URL = 'https://refractlabs.com';
 const TWITTER_HANDLE = '@refractlabs';
 const DEFAULT_KEYWORDS =
-  'web development agency, UI UX design, social media management, React development, Next.js, digital marketing, software development, brand strategy, creative agency, RefractLabs';
+  'Ritish Sharma, full stack software engineer, AI GenAI applications, Vue.js, React, TypeScript, Spring Boot, Node.js, portfolio, Refract Labs';
 
 const SEO = ({
   title,

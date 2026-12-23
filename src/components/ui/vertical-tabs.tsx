@@ -78,9 +78,9 @@ function CardParticles({ color, count = 28 }: { color: string; count?: number })
 const SERVICES = [
   {
     id: '01',
-    title: 'Web Development',
+    title: 'Full-Stack Development',
     description:
-      'Transform concepts into high-performance experiences. We engineer story-driven websites that turn your brand into a premium digital product.',
+      'I build end-to-end web applications — crafting Vue 3 and React interfaces backed by Spring Boot and Node.js APIs.',
     icon: (
       <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
         <circle cx="12" cy="12" r="10" />
@@ -94,9 +94,9 @@ const SERVICES = [
   },
   {
     id: '02',
-    title: 'Social Media Management',
+    title: 'Frontend & UI Engineering',
     description:
-      'We craft content, run campaigns and grow communities across every platform that matters. Consistent visuals, data-driven strategy.',
+      'I deliver responsive, high-performance pages with Vue 3, React, TypeScript, Tailwind CSS and Material-UI — built for speed and usability.',
     icon: (
       <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
         <path d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zm0 0h12a2 2 0 002-2v-4a2 2 0 00-2-2h-2.343M11 7.343l1.657-1.657a2 2 0 012.828 0l2.829 2.829a2 2 0 010 2.828l-8.486 8.485M7 17h.01" />
@@ -109,9 +109,9 @@ const SERVICES = [
   },
   {
     id: '03',
-    title: 'Software / AI',
+    title: 'Backend & APIs',
     description:
-      'We replace manual processes with intelligent software tailored to your specific operations. Custom AI solutions that adapt smarter.',
+      'I develop Spring Boot and Node.js REST APIs, microservices and secure integrations — from JWT/OAuth to Stripe billing and webhooks.',
     icon: (
       <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
         <path d="M8 9l-3 3 3 3m8-6l3 3-3 3m-5-9l-2 12" />
@@ -124,9 +124,9 @@ const SERVICES = [
   },
   {
     id: '04',
-    title: '3D Animation',
+    title: 'AI / GenAI Integration',
     description:
-      'We build cinematic 3D assets designed to give your brand a premium feel. Motion graphics that captivate and convert.',
+      'I integrate OpenAI, Claude, Gemini, ElevenLabs, RunwayML and Fal AI into products with retry, error-handling and fallback logic.',
     icon: (
       <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
         <path d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z" />
@@ -211,7 +211,7 @@ export function VerticalTabs() {
               marginBottom: '14px',
             }}
           >
-            Services
+            Skills
           </span>
           <h2
             style={{
@@ -222,7 +222,7 @@ export function VerticalTabs() {
               lineHeight: 1.15,
             }}
           >
-            Core capabilities
+            Skills &amp; capabilities
           </h2>
           <p
             style={{
@@ -233,7 +233,7 @@ export function VerticalTabs() {
               lineHeight: 1.7,
             }}
           >
-            From brand identity to custom software — we build the entire ecosystem your business runs on.
+            From clean interfaces to custom software — I build the complete digital product you need.
           </p>
         </div>
 
